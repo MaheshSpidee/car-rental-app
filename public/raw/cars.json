@@ -1,0 +1,122 @@
+[
+    {
+      "name": "Maruti Suzuki Sx4 2020",
+      "details": "Manual, Petrol, 5 Seaters",
+      "rating": 4.8,
+      "price": "INR 189/hr",
+      "excludingFees": "INR 848 Excluding fees",
+      "image": "/src/assets/car-1.jpg"
+    },
+    {
+      "name": "Maruti Suzuki Sx4 2020",
+      "details": "Manual, Petrol, 5 Seaters",
+      "rating": 4.8,
+      "price": "INR 189/hr",
+      "excludingFees": "INR 848 Excluding fees",
+      "image": "/src/assets/car-1.jpg"
+    },
+    {
+      "name": "Maruti Suzuki Sx4 2020",
+      "details": "Manual, Petrol, 5 Seaters",
+      "rating": 4.8,
+      "price": "INR 189/hr",
+      "excludingFees": "INR 848 Excluding fees",
+      "image": "/src/assets/car-1.jpg"
+    },
+    {
+      "name": "Hyundai Creta 2021",
+      "details": "Automatic, Diesel, 5 Seaters",
+      "rating": 4.5,
+      "price": "INR 200/hr",
+      "excludingFees": "INR 900 Excluding fees",
+      "image": "/src/assets/car-2.jpg"
+    },
+    {
+      "name": "Hyundai Creta 2021",
+      "details": "Automatic, Diesel, 5 Seaters",
+      "rating": 4.5,
+      "price": "INR 200/hr",
+      "excludingFees": "INR 900 Excluding fees",
+      "image": "/src/assets/car-2.jpg"
+    },
+    {
+      "name": "Hyundai Creta 2021",
+      "details": "Automatic, Diesel, 5 Seaters",
+      "rating": 4.5,
+      "price": "INR 200/hr",
+      "excludingFees": "INR 900 Excluding fees",
+      "image": "/src/assets/car-2.jpg"
+    },
+    {
+      "name": "Lamborgini 2022",
+      "details": "Automatic, Diesel, 5 Seaters",
+      "rating": 4.5,
+      "price": "INR 200/hr",
+      "excludingFees": "INR 900 Excluding fees",
+      "image": "/src/assets/car-3.jpg"
+    },
+    {
+      "name": "Lamborgini 2022",
+      "details": "Automatic, Diesel, 5 Seaters",
+      "rating": 4.5,
+      "price": "INR 200/hr",
+      "excludingFees": "INR 900 Excluding fees",
+      "image": "/src/assets/car-3.jpg"
+    },
+    {
+      "name": "Lamborgini 2022",
+      "details": "Automatic, Diesel, 5 Seaters",
+      "rating": 4.5,
+      "price": "INR 200/hr",
+      "excludingFees": "INR 900 Excluding fees",
+      "image": "/src/assets/car-3.jpg"
+    },
+    {
+      "name": "Ferrari 2023",
+      "details": "Automatic, Diesel, 5 Seaters",
+      "rating": 4.5,
+      "price": "INR 200/hr",
+      "excludingFees": "INR 900 Excluding fees",
+      "image": "/src/assets/car-4.jpg"
+    },
+    {
+      "name": "Ferrari 2023",
+      "details": "Automatic, Diesel, 5 Seaters",
+      "rating": 4.5,
+      "price": "INR 200/hr",
+      "excludingFees": "INR 900 Excluding fees",
+      "image": "/src/assets/car-4.jpg"
+    },
+    {
+      "name": "Ferrari 2023",
+      "details": "Automatic, Diesel, 5 Seaters",
+      "rating": 4.5,
+      "price": "INR 200/hr",
+      "excludingFees": "INR 900 Excluding fees",
+      "image": "/src/assets/car-4.jpg"
+    },
+    {
+      "name": "Toyota Innova 2024",
+      "details": "Automatic, Diesel, 5 Seaters",
+      "rating": 4.5,
+      "price": "INR 200/hr",
+      "excludingFees": "INR 900 Excluding fees",
+      "image": "/src/assets/car-4.jpg"
+    },
+    {
+      "name": "Toyota Innova 2024",
+      "details": "Automatic, Diesel, 5 Seaters",
+      "rating": 4.5,
+      "price": "INR 200/hr",
+      "excludingFees": "INR 900 Excluding fees",
+      "image": "/src/assets/car-4.jpg"
+    },
+    {
+      "name": "Toyota Innova 2024",
+      "details": "Automatic, Diesel, 5 Seaters",
+      "rating": 4.5,
+      "price": "INR 200/hr",
+      "excludingFees": "INR 900 Excluding fees",
+      "image": "/src/assets/car-4.jpg"
+    }
+  ]
